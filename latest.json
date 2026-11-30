@@ -1,15 +1,15 @@
 {
-    "version":  "0.149.6",
-    "notes":  "View titles stay in place when resizing views, and divider lines are equally thin.\n\n### Fixed\n- Dragging a divider between views no longer piles the view titles up in one corner.\n- On scaled displays (125%, 150%…) horizontal divider lines no longer look thicker than vertical ones.\n\n---\nWindows x64 installer with signed automatic updates and the corresponding AGPL source code. The installer is not Authenticode-signed: on first install choose **More info \u003e Run anyway**.",
-    "pub_date":  "2026-11-29T23:55:39Z",
+    "version":  "0.150.1",
+    "notes":  "New Direction command, and smooth shading on filleted corners.\n\n### New\n- Direction (Analyze \u003e Inspect edges and direction): shows which way curves, surfaces, open polysurfaces and meshes face, and reverses them. Flip turns the proposal; Enter applies in one Undo step. Closed solids always face outward.\n\n### Improved\n- The Reverse curve command answers to Flip; Dir and Direction open the new command.\n\n### Fixed\n- Surfaces with a pole, such as the sphere corner where three fillets meet, no longer show faceted or dark shading.\n- Filleting edges one after another at a corner now gives exactly the same result as filleting them together.\n\n---\nWindows x64 installer with signed automatic updates and the corresponding AGPL source code. The installer is not Authenticode-signed: on first install choose **More info \u003e Run anyway**.",
+    "pub_date":  "2026-11-30T01:23:27Z",
     "platforms":  {
                       "windows-x86_64-nsis":  {
-                                                  "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN2ovT0ZLbkVueWRXNVFGN28xTWhMVUZ0LzBDb1dOc1JOTHRhY1hwQ0NLTEphdHlZa3pNcExJSzRmNnoyTUdRT1pmZVlIWlVOaGNIYWlJVjVlRXk3V2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk2NDY0CWZpbGU6RGFodV8wLjE0OS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE0OS42Ck94R2xtc3k5ZW5Za0NQemV4UkFVUXRtYXhnWWRKQXMwNi9nUEFIcCt5TXltR2t0MXRPQnB6T0NESDlYdlhkTTVZVHBQcTBFWk14eDV1cmpFcVV4d0FnPT0K",
-                                                  "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.149.6/Dahu_0.149.6_x64-setup.exe"
+                                                  "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN3M1SHdJZVNTODRWRFhUbkxWN2xsOFl1QXRRdi93aUZ4aXlBS1RkVHV2MXNBMkh4dTNYaFZJenlmanVRSDl0cjZ4NDlrTTZNMENOdnhvRzZyS3NiUXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAxNzI2CWZpbGU6RGFodV8wLjE1MC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1MC4xCjVvYUhrUGtwUjVrRWxraktQeUNFcjhUd0trenJpKzg0MHQyd2d0N2pHODBwZWswUUgrMkhYbzBnTGZMOUw5ZjZOU2hUT0psOE1nRFZQQVZiZ2o2TURnPT0K",
+                                                  "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.150.1/Dahu_0.150.1_x64-setup.exe"
                                               },
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN2ovT0ZLbkVueWRXNVFGN28xTWhMVUZ0LzBDb1dOc1JOTHRhY1hwQ0NLTEphdHlZa3pNcExJSzRmNnoyTUdRT1pmZVlIWlVOaGNIYWlJVjVlRXk3V2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk2NDY0CWZpbGU6RGFodV8wLjE0OS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE0OS42Ck94R2xtc3k5ZW5Za0NQemV4UkFVUXRtYXhnWWRKQXMwNi9nUEFIcCt5TXltR2t0MXRPQnB6T0NESDlYdlhkTTVZVHBQcTBFWk14eDV1cmpFcVV4d0FnPT0K",
-                                             "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.149.6/Dahu_0.149.6_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN3M1SHdJZVNTODRWRFhUbkxWN2xsOFl1QXRRdi93aUZ4aXlBS1RkVHV2MXNBMkh4dTNYaFZJenlmanVRSDl0cjZ4NDlrTTZNMENOdnhvRzZyS3NiUXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAxNzI2CWZpbGU6RGFodV8wLjE1MC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1MC4xCjVvYUhrUGtwUjVrRWxraktQeUNFcjhUd0trenJpKzg0MHQyd2d0N2pHODBwZWswUUgrMkhYbzBnTGZMOUw5ZjZOU2hUT0psOE1nRFZQQVZiZ2o2TURnPT0K",
+                                             "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.150.1/Dahu_0.150.1_x64-setup.exe"
                                          }
                   }
 }
