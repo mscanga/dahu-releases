@@ -1,15 +1,15 @@
 {
-    "version":  "0.150.5",
-    "notes":  "Large models frame and select smoothly; lighter Layers and Properties panels.\n\n### Improved\n- Fit all frames the model even when an imported file carries stray points far away, and says how many it left out.\n- Window and crossing selection on large models no longer freezes the window.\n- Layers: the search field and the Add button share one row.\n- Properties: one line tells what the panel shows (document, object, selection or group); notes sit behind the info button.\n\n---\nWindows x64 installer with signed automatic updates and the corresponding AGPL source code. The installer is not Authenticode-signed: on first install choose **More info \u003e Run anyway**.",
-    "pub_date":  "2026-11-30T16:33:43Z",
+    "version":  "0.150.6",
+    "notes":  "Layers panel: clicks no longer start editing a layer name.\n\n### Fixed\n- Layers: clicking the empty list area or a layer name no longer shows a text cursor in the name; double-click or F2 still renames.\n\n---\nWindows x64 installer with signed automatic updates and the corresponding AGPL source code. The installer is not Authenticode-signed: on first install choose **More info \u003e Run anyway**.",
+    "pub_date":  "2026-12-04T19:21:00Z",
     "platforms":  {
                       "windows-x86_64-nsis":  {
-                                                  "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN3VtV0Q0eUl4aEF6N0VWS1FwVmVXSWhZd0E2RXdQOTR1aG9ycDJmOWgweFJad3A3WkRHV2pZMlNMczR1dXFnbEZ0dTBTeXJDRUE1SXdacTVLZi9ZMUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU2MjgyCWZpbGU6RGFodV8wLjE1MC41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1MC41CllpN3BvT1NpMituLzBhdTBtd3VWb2VlbGV4bFN1NTlrSDJvbkphYW41eCtjWnZNQ0szNnVSUDlzNS8vNm9ZeUpUVy96ZHA2OUVvaTJLaEVCajlSb0FnPT0K",
-                                                  "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.150.5/Dahu_0.150.5_x64-setup.exe"
+                                                  "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN3RnK1hsbTJ6SnRSaVd4djlmcSs2UGs4UDByMExrczVkMklwVXJ4enRGUys0TXBBSS9sMkRxajh3WjNsRUtoeWM0d1VJZko4ZlJHQTQ1UTN6MVVMSGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDExOTg0CWZpbGU6RGFodV8wLjE1MC42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1MC42CnZQYXc5NjRjSDk0U0VOei9WdS9jWHA2UW4zdElBRlZPZFZPU0VTeVQxd2FKOHlyMk1CYnBDTFhSZklXK0pOS0lySXRaajduM0tneGNYRi9KVGs3M0JnPT0K",
+                                                  "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.150.6/Dahu_0.150.6_x64-setup.exe"
                                               },
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN3VtV0Q0eUl4aEF6N0VWS1FwVmVXSWhZd0E2RXdQOTR1aG9ycDJmOWgweFJad3A3WkRHV2pZMlNMczR1dXFnbEZ0dTBTeXJDRUE1SXdacTVLZi9ZMUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU2MjgyCWZpbGU6RGFodV8wLjE1MC41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1MC41CllpN3BvT1NpMituLzBhdTBtd3VWb2VlbGV4bFN1NTlrSDJvbkphYW41eCtjWnZNQ0szNnVSUDlzNS8vNm9ZeUpUVy96ZHA2OUVvaTJLaEVCajlSb0FnPT0K",
-                                             "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.150.5/Dahu_0.150.5_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN3RnK1hsbTJ6SnRSaVd4djlmcSs2UGs4UDByMExrczVkMklwVXJ4enRGUys0TXBBSS9sMkRxajh3WjNsRUtoeWM0d1VJZko4ZlJHQTQ1UTN6MVVMSGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDExOTg0CWZpbGU6RGFodV8wLjE1MC42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1MC42CnZQYXc5NjRjSDk0U0VOei9WdS9jWHA2UW4zdElBRlZPZFZPU0VTeVQxd2FKOHlyMk1CYnBDTFhSZklXK0pOS0lySXRaajduM0tneGNYRi9KVGs3M0JnPT0K",
+                                             "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.150.6/Dahu_0.150.6_x64-setup.exe"
                                          }
                   }
 }
