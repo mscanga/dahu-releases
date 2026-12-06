@@ -1,15 +1,15 @@
 {
-    "version":  "0.150.7",
-    "notes":  "Clearer file drop hint.\n\n### Improved\n- Dragging files onto the window shows one short line saying what the drop will do: open, open or import, or import.\n\n---\nWindows x64 installer with signed automatic updates and the corresponding AGPL source code. The installer is not Authenticode-signed: on first install choose **More info \u003e Run anyway**.",
-    "pub_date":  "2026-12-06T21:33:44Z",
+    "version":  "0.151.0",
+    "notes":  "Lighter selection colours on the light theme and no stray focus frames.\n\n### Improved\n- Light theme: selection colours are lighter and brighter; interface accent and selection swatches show the same colours.\n- A custom selection colour that is hard to see on the current theme shows a warning mark on the Custom button.\n\n### Fixed\n- Clicking a button, list or menu no longer leaves a dark frame around it; focus rings appear only when navigating with Tab.\n\n---\nWindows x64 installer with signed automatic updates and the corresponding AGPL source code. The installer is not Authenticode-signed: on first install choose **More info \u003e Run anyway**.",
+    "pub_date":  "2026-12-06T22:59:26Z",
     "platforms":  {
                       "windows-x86_64-nsis":  {
-                                                  "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN3FzUXNHMkIzM3lOL3RJaSt6ZVUvVEIveXJIVnVZVzZOYVRGZm5wSGhLM0g4NitMUC9iRVlPLzhpWCtjRis2MVQ5TWxybjZSZVhuVC9uMk1pb0pzSXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkyNjU2CWZpbGU6RGFodV8wLjE1MC43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1MC43CllEYk5sK0JiWjByaVNmSWd1dzlsL1c1Yi93aWV1RytDaUVaVGh6eDRPZC8xNlNSRlcyRFVNOFlDamJSNVFuc1dSd1VjTTRxeGRQLytaMHNMU1h1b0NnPT0K",
-                                                  "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.150.7/Dahu_0.150.7_x64-setup.exe"
+                                                  "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN2oydDIzSWVqQVJWdEphRmFnZ3NMaUc3OHVtMDdlRCtCTzBPQzU0dzVnTnUvZHBvS3dldVI2TUZ3cWRINEZSOEhHRGFmbjJFbm9wMWo5SjkwT2I0R3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk3ODY2CWZpbGU6RGFodV8wLjE1MS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1MS4wCkxETmxtYWJLSXArby91NFI0dEhhOXVpcm94UkUwVHBlNU1KTWVTZnFjaS8yTjdZaENWS1QyMVN1S3ViZzZQNzRsdFUzN2hqSlJ3enhDZTJ1QWdCdkJnPT0K",
+                                                  "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.151.0/Dahu_0.151.0_x64-setup.exe"
                                               },
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN3FzUXNHMkIzM3lOL3RJaSt6ZVUvVEIveXJIVnVZVzZOYVRGZm5wSGhLM0g4NitMUC9iRVlPLzhpWCtjRis2MVQ5TWxybjZSZVhuVC9uMk1pb0pzSXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkyNjU2CWZpbGU6RGFodV8wLjE1MC43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1MC43CllEYk5sK0JiWjByaVNmSWd1dzlsL1c1Yi93aWV1RytDaUVaVGh6eDRPZC8xNlNSRlcyRFVNOFlDamJSNVFuc1dSd1VjTTRxeGRQLytaMHNMU1h1b0NnPT0K",
-                                             "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.150.7/Dahu_0.150.7_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN2oydDIzSWVqQVJWdEphRmFnZ3NMaUc3OHVtMDdlRCtCTzBPQzU0dzVnTnUvZHBvS3dldVI2TUZ3cWRINEZSOEhHRGFmbjJFbm9wMWo5SjkwT2I0R3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk3ODY2CWZpbGU6RGFodV8wLjE1MS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1MS4wCkxETmxtYWJLSXArby91NFI0dEhhOXVpcm94UkUwVHBlNU1KTWVTZnFjaS8yTjdZaENWS1QyMVN1S3ViZzZQNzRsdFUzN2hqSlJ3enhDZTJ1QWdCdkJnPT0K",
+                                             "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.151.0/Dahu_0.151.0_x64-setup.exe"
                                          }
                   }
 }
