@@ -1,15 +1,15 @@
 {
-    "version":  "0.166.0",
-    "notes":  "Smoother navigation on heavy models, imported files on their own layer, and a Preferences fix.\n\n### Improved\n- Orbit, pan and zoom on heavy models start smoothly: the lighter display is chosen from the first move instead of after several slow frames.\n- Imported STEP, IGES, OBJ, STL, 3MF, DXF and SVG files go to a layer named after the file, coloured with the file\u0027s most common colour; changing the layer colour recolours the model, and objects of other colours keep theirs.\n- Layers created from an imported file take the main colour of their objects.\n\n### Fixed\n- Done in Preferences no longer refuses a new display quality while a command or a view update is running: the quality is saved and applied as soon as it ends.\n\n---\nWindows x64 installer with signed automatic updates and the corresponding AGPL source code. The installer is not Authenticode-signed: on first install choose **More info \u003e Run anyway**.",
-    "pub_date":  "2026-12-14T16:46:30Z",
+    "version":  "0.166.1",
+    "notes":  "A file opened from another format is no longer discarded without asking.\n\n### Fixed\n- A STEP, IGES, OBJ or other non-DAHU file opened as a new document now counts as unsaved: New, Open and closing the app ask to save it first, suggesting a .dahu project with the same name.\n\n---\nWindows x64 installer with signed automatic updates and the corresponding AGPL source code. The installer is not Authenticode-signed: on first install choose **More info \u003e Run anyway**.",
+    "pub_date":  "2026-12-15T08:47:08Z",
     "platforms":  {
                       "windows-x86_64-nsis":  {
-                                                  "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN3FzR2c1Q01rNENXSFVyU1ZrLzVvUEpjaVNaZ2JueXRmMEVsdDVRLzZRRUFWdk1SSTJuUk8yVi8rNi9ETkFYUDBrUXhCOGR4dUVsMGkzVjd4R21lbEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjY2Njg1CWZpbGU6RGFodV8wLjE2Ni4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE2Ni4wCktiZEY1R3pRTWVZYlRZbWs0b1Rwb0JPdWh4NmlhZUcvRHBLRGFrS3h3Rmxlc25aQ2phM3QxVFFTWFdWVzBrcTZVWHV2QjE3NDhLbld6NkQzWHFNVUF3PT0K",
-                                                  "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.166.0/Dahu_0.166.0_x64-setup.exe"
+                                                  "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN2syR2FyWVdRYjJNTHJpNGdGSngzL0NsS3hmalovR2pOUFBqREUvZ20zeXpIc3BmVHBENXpxWUdRNHpkQ1B4VU9DVzl1SHZ4dVp5ZHRXMjNGL0ZHNHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI0Mjc1CWZpbGU6RGFodV8wLjE2Ni4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE2Ni4xCk1nTERpM0RsVkRtRCtMaERkOWZnUW1QQ3E3SzAxcFlDbnVudUx2T0xMT3ZtNVVPSFN6Ti9ENU9zNDVUYmNFZUdqRjFBdmErTVQxSlZ4UER0RVJyMkJRPT0K",
+                                                  "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.166.1/Dahu_0.166.1_x64-setup.exe"
                                               },
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN3FzR2c1Q01rNENXSFVyU1ZrLzVvUEpjaVNaZ2JueXRmMEVsdDVRLzZRRUFWdk1SSTJuUk8yVi8rNi9ETkFYUDBrUXhCOGR4dUVsMGkzVjd4R21lbEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjY2Njg1CWZpbGU6RGFodV8wLjE2Ni4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE2Ni4wCktiZEY1R3pRTWVZYlRZbWs0b1Rwb0JPdWh4NmlhZUcvRHBLRGFrS3h3Rmxlc25aQ2phM3QxVFFTWFdWVzBrcTZVWHV2QjE3NDhLbld6NkQzWHFNVUF3PT0K",
-                                             "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.166.0/Dahu_0.166.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReTNuL2tUbHgzN2syR2FyWVdRYjJNTHJpNGdGSngzL0NsS3hmalovR2pOUFBqREUvZ20zeXpIc3BmVHBENXpxWUdRNHpkQ1B4VU9DVzl1SHZ4dVp5ZHRXMjNGL0ZHNHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI0Mjc1CWZpbGU6RGFodV8wLjE2Ni4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE2Ni4xCk1nTERpM0RsVkRtRCtMaERkOWZnUW1QQ3E3SzAxcFlDbnVudUx2T0xMT3ZtNVVPSFN6Ti9ENU9zNDVUYmNFZUdqRjFBdmErTVQxSlZ4UER0RVJyMkJRPT0K",
+                                             "url":  "https://github.com/mscanga/dahu-releases/releases/download/v0.166.1/Dahu_0.166.1_x64-setup.exe"
                                          }
                   }
 }
